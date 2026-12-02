@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Note G# - Plataforma Científica e Acadêmica</title>
+    <!-- plugins:css -->
+    <link rel="stylesheet" href="assets/vendors/mdi/css/materialdesignicons.min.css">
+    <link rel="stylesheet" href="assets/vendors/ti-icons/css/themify-icons.css">
+    <link rel="stylesheet" href="assets/vendors/css/vendor.bundle.base.css">
+    <link rel="stylesheet" href="assets/vendors/font-awesome/css/font-awesome.min.css">
+    <link rel="stylesheet" href="assets/vendors/bootstrap-datepicker/bootstrap-datepicker.min.css">
+    <!-- Layout styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/darkmode.css">
+    <link rel="shortcut icon" href="assets/images/favicon.png" />
+  </head>
+  <body>
+    <div class="container-scroller">
+      <!-- Navbar (UC02, UC03, UC05, UC13, UC17) -->
+      <nav class="navbar default-layout-navbar col-lg-12 col-12 p-0 fixed-top d-flex flex-row">
+        <div class="text-center navbar-brand-wrapper d-flex align-items-center justify-content-start">
+          <a class="navbar-brand brand-logo" href="index.html"><img src="assets/images/logo.png" alt="Note G#" /></a>
+          <a class="navbar-brand brand-logo-mini" href="index.html"><img src="assets/images/logo-mini.svg" alt="Note G#" /></a>
+        </div>
+        <div class="navbar-menu-wrapper d-flex align-items-stretch">
+          <button class="navbar-toggler navbar-toggler align-self-center" type="button" data-toggle="minimize">
+            <span class="mdi mdi-menu"></span>
+          </button>
+          <!-- Search Field (UC13) -->
+          <div class="search-field d-none d-md-block">
+            <form class="d-flex align-items-center h-100" action="#">
+              <div class="input-group">
+                <div class="input-group-prepend bg-transparent">
+                  <i class="input-group-text border-0 mdi mdi-magnify"></i>
+                </div>
+                <input type="text" class="form-control bg-transparent border-0" placeholder="Pesquisar projetos, artigos...">
+              </div>
+            </form>
+          </div>
+          <ul class="navbar-nav navbar-nav-right">
+            <!-- Notifications (UC17) -->
+            <li class="nav-item dropdown">
+              <a class="nav-link count-indicator dropdown-toggle" id="notificationDropdown" href="#" data-bs-toggle="dropdown">
+                <i class="mdi mdi-bell-outline"></i>
+                <span class="count-symbol bg-danger"></span>
+              </a>
+              <div class="dropdown-menu dropdown-menu-end navbar-dropdown preview-list" aria-labelledby="notificationDropdown">
+                <h6 class="p-3 mb-0">Notificações</h6>
+                <div class="dropdown-divider"></div>
+                <a class="dropdown-item preview-item">
+                  <div class="preview-thumbnail">
+                    <div class="preview-icon bg-success">
+                      <i class="mdi mdi-calendar"></i>
+                    </div>
+                  </div>
+                  <div class="preview-item-content d-flex align-items-start flex-column justify-content-center">
+                    <h6 class="preview-subject font-weight-normal mb-1">Novo Simpósio</h6>
+                    <p class="text-gray ellipsis mb-0"> Inscrições abertas para submissão científica </p>
+                  </div>
+                </a>
+                <div class="dropdown-divider"></div>
+                <a class="dropdown-item preview-item">
+                  <div class="preview-thumbnail">
+                    <div class="preview-icon bg-warning">
+                      <i class="mdi mdi-comment-text-outline"></i>
+                    </div>
+                  </div>
+                  <div class="preview-item-content d-flex align-items-start flex-column justify-content-center">
+                    <h6 class="preview-subject font-weight-normal mb-1">Novo Comentário</h6>
+                    <p class="text-gray ellipsis mb-0"> Mariana comentou no artigo de Vue 3 </p>
+                  </div>
+                </a>
+                <div class="dropdown-divider"></div>
+                <a class="dropdown-item preview-item">
+                  <div class="preview-thumbnail">
+                    <div class="preview-icon bg-info">
+                      <i class="mdi mdi-shield-check"></i>
+                    </div>
+                  </div>
+                  <div class="preview-item-content d-flex align-items-start flex-column justify-content-center">
+                    <h6 class="preview-subject font-weight-normal mb-1">Painel Moderador</h6>
+                    <p class="text-gray ellipsis mb-0"> 1 denúncia revisada com sucesso </p>
+                  </div>
+                </a>
+                <div class="dropdown-divider"></div>
+                <h6 class="p-3 mb-0 text-center text-primary" style="cursor:pointer;" onclick="if(window.showToastNotification) window.showToastNotification('Todas as notificações foram marcadas como lidas.');">Ver todas as notificações</h6>
+              </div>
+            </li>
+            <!-- User Profile Dropdown (UC03) -->
+            <li class="nav-item nav-profile dropdown">
+              <!-- Dynamically populated by authModals.js -->
+            </li>
+          </ul>
+          <button class="navbar-toggler navbar-toggler-right d-lg-none align-self-center" type="button" data-toggle="offcanvas">
+            <span class="mdi mdi-menu"></span>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Page Body Wrapper -->
+      <div class="container-fluid page-body-wrapper">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar sidebar-offcanvas" id="sidebar">
+          <ul class="nav">
+            <li class="nav-item active">
+              <a class="nav-link" href="index.html">
+                <span class="menu-title">Página Inicial</span>
+                <i class="mdi mdi-home menu-icon"></i>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="pages/artigos/artigos.html">
+                <span class="menu-title">Artigos Científicos</span>
+                <i class="mdi mdi-book-open-page-variant menu-icon"></i>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="pages/foruns/foruns.html">
+                <span class="menu-title">Fóruns de Discussão</span>
+                <i class="mdi mdi-forum menu-icon"></i>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="pages/cientista/gerenciar-artigos.html">
+                <span class="menu-title">Gerenciar Artigos</span>
+                <i class="mdi mdi-file-document-edit menu-icon"></i>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="pages/admin/moderation.html">
+                <span class="menu-title">Moderação</span>
+                <i class="mdi mdi-shield-account menu-icon" style="color: #a855f7;"></i>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="pages/conta/perfil.html">
+                <span class="menu-title">Configurações da Conta</span>
+                <i class="mdi mdi-account-cog menu-icon"></i>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="pages/comum/sobrenos.html">
+                <span class="menu-title">Sobre Nós</span>
+                <i class="mdi mdi-information-outline menu-icon"></i>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Main Panel -->
+        <div class="main-panel">
+          <div class="content-wrapper">
+            <!-- Header Dashboard -->
+            <div class="page-header">
+              <h3 class="page-title">
+                <span class="page-title-icon bg-gradient-primary text-white me-2">
+                  <i class="mdi mdi-home"></i>
+                </span> Painel Acadêmico
+              </h3>
+              <nav aria-label="breadcrumb">
+                <ul class="breadcrumb">
+                  <li class="breadcrumb-item active" aria-current="page">
+                    <span></span>Visão Geral <i class="mdi mdi-check-decagram icon-sm text-primary align-middle"></i>
+                  </li>
+                </ul>
+              </nav>
+            </div>
+
+            <!-- Stats Metrics Row (matching prototype p. 8 & 9) -->
+            <div class="row">
+              <div class="col-md-4 stretch-card grid-margin">
+                <div class="card bg-gradient-danger card-img-holder text-white">
+                  <div class="card-body">
+                    <img src="assets/images/dashboard/circle.svg" class="card-img-absolute" alt="circle-image" />
+                    <h4 class="font-weight-normal mb-3">Artigos Publicados <i class="mdi mdi-book-open-variant mdi-24px float-end"></i></h4>
+                    <h2 class="mb-5">$ 15,0000</h2>
+                    <h6 class="card-text">Crescimento de 60% neste mês</h6>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 stretch-card grid-margin">
+                <div class="card bg-gradient-info card-img-holder text-white">
+                  <div class="card-body">
+                    <img src="assets/images/dashboard/circle.svg" class="card-img-absolute" alt="circle-image" />
+                    <h4 class="font-weight-normal mb-3">Leituras Acadêmicas <i class="mdi mdi-eye mdi-24px float-end"></i></h4>
+                    <h2 class="mb-5">45,6334</h2>
+                    <h6 class="card-text">Visualizações em todo o portal</h6>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 stretch-card grid-margin">
+                <div class="card bg-gradient-success card-img-holder text-white">
+                  <div class="card-body">
+                    <img src="assets/images/dashboard/circle.svg" class="card-img-absolute" alt="circle-image" />
+                    <h4 class="font-weight-normal mb-3">Pesquisadores Conectados <i class="mdi mdi-school mdi-24px float-end"></i></h4>
+                    <h2 class="mb-5">95,5741</h2>
+                    <h6 class="card-text">Comunidade ativa</h6>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Charts Row -->
+            <div class="row">
+              <div class="col-md-7 grid-margin stretch-card">
+                <div class="card">
+                  <div class="card-body">
+                    <div class="clearfix">
+                      <h4 class="card-title float-start">Estatísticas de Acesso e Publicações</h4>
+                      <div id="visit-sale-chart-legend" class="rounded-legend legend-horizontal legend-top-right float-end"></div>
+                    </div>
+                    <canvas id="visit-sale-chart" class="mt-4"></canvas>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-5 grid-margin stretch-card">
+                <div class="card">
+                  <div class="card-body">
+                    <h4 class="card-title">Distribuição por Área</h4>
+                    <div class="doughnutjs-wrapper d-flex justify-content-center">
+                      <canvas id="traffic-chart"></canvas>
+                    </div>
+                    <div id="traffic-chart-legend" class="rounded-legend legend-vertical legend-bottom-left pt-4"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Recent Articles Showcase (UC14, p. 20) -->
+            <div class="row">
+              <div class="col-12 grid-margin">
+                <div class="card">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                      <div>
+                        <h4 class="card-title mb-1">Artigos Recentes em Destaque</h4>
+                        <p class="text-muted mb-0" style="font-size: 13px;">Últimas publicações de pesquisadores credenciados no Note G#</p>
+                      </div>
+                      <a href="pages/artigos/artigos.html" class="btn btn-sm btn-gradient-primary">
+                        Ver Todos os Artigos <i class="mdi mdi-arrow-right"></i>
+                      </a>
+                    </div>
+                    
+                    <div class="row">
+                      <!-- Article 1 -->
+                      <div class="col-md-6 mb-3">
+                        <div class="p-3 border rounded h-100 d-flex flex-column justify-content-between" style="background:var(--bg-color, #f8fafc);">
+                          <div>
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                              <span class="badge badge-gradient-primary">Front-end</span>
+                              <small class="text-muted">Jun 21, 2026</small>
+                            </div>
+                            <h5 class="font-weight-bold mb-2">Introdução ao Vue 3 e o Futuro do Desenvolvimento Web</h5>
+                            <p class="text-muted" style="font-size:13px; line-height: 1.5;">
+                              Descubra como o ecossistema evoluiu, as melhores práticas de Composition API e o que esperar do framework...
+                            </p>
+                          </div>
+                          <div class="d-flex justify-content-between align-items-center pt-2 border-top">
+                            <span class="small font-weight-bold"><i class="mdi mdi-account text-primary me-1"></i>Lucas Almeida</span>
+                            <a href="pages/artigos/artigos.html?id=1" class="text-primary font-weight-bold small">Ler artigo completo &rarr;</a>
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- Article 2 -->
+                      <div class="col-md-6 mb-3">
+                        <div class="p-3 border rounded h-100 d-flex flex-column justify-content-between" style="background:var(--bg-color, #f8fafc);">
+                          <div>
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                              <span class="badge badge-gradient-info">Banco de Dados</span>
+                              <small class="text-muted">Jun 18, 2026</small>
+                            </div>
+                            <h5 class="font-weight-bold mb-2">Guia de Otimização de Consultas SQL</h5>
+                            <p class="text-muted" style="font-size:13px; line-height: 1.5;">
+                              Dicas essenciais para desenvolvedores juniores e plenos otimizarem suas queries, criarem índices inteligentes e evitarem gargalos.
+                            </p>
+                          </div>
+                          <div class="d-flex justify-content-between align-items-center pt-2 border-top">
+                            <span class="small font-weight-bold"><i class="mdi mdi-account text-info me-1"></i>Carlos Eduardo</span>
+                            <a href="pages/artigos/artigos.html?id=2" class="text-primary font-weight-bold small">Ler artigo completo &rarr;</a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- content-wrapper ends -->
+
+          <!-- Footer (UC01) -->
+          <footer class="footer">
+            <div class="d-sm-flex justify-content-center justify-content-sm-between">
+              <span class="text-muted text-center text-sm-left d-block d-sm-inline-block">
+                Copyright © 2026 Note G# - <a href="pages/comum/sobrenos.html">Sobre nós</a>. Todos os direitos reservados.
+              </span>
+            </div>
+          </footer>
+        </div>
+        <!-- main-panel ends -->
+      </div>
+      <!-- page-body-wrapper ends -->
+    </div>
+    <!-- container-scroller -->
+
+    <!-- plugins:js -->
+    <script src="assets/vendors/js/vendor.bundle.base.js"></script>
+    <script src="assets/vendors/chart.js/chart.umd.js"></script>
+    <script src="assets/vendors/bootstrap-datepicker/bootstrap-datepicker.min.js"></script>
+    <script src="assets/js/off-canvas.js"></script>
+    <script src="assets/js/misc.js"></script>
+    <script src="assets/js/settings.js"></script>
+    <script src="assets/js/todolist.js"></script>
+    <script src="assets/js/jquery.cookie.js"></script>
+    <script src="assets/js/dashboard.js"></script>
+  </body>
+</html>
